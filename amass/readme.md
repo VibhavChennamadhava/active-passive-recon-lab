@@ -13,7 +13,7 @@ Amass is an industry-standard OSINT and external asset discovery tool used to en
 - Support external attack surface mapping
 
 ---
-
+![Passive scan](screenshots/amass_3.png)
 ## 🧪 Commands Used
 
 ### 🔹 Passive Enumeration (`owasp.org`)
