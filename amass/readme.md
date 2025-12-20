@@ -13,15 +13,15 @@ Amass is an industry-standard OSINT and external asset discovery tool used to en
 - Support external attack surface mapping
 
 ---
-![Passive scan](screenshots/amass_3.png)
+
 ## 🧪 Commands Used
 
 ### 🔹 Passive Enumeration (`owasp.org`)
 ```bash
 amass enum -passive -d owasp.org
-
-!(screenshots/amass_2.png)
-
+```
+![Passive scan](screenshots/amass_2.png)
+```
 amass enum -active -d wix.com
-
-![Passive scan](screenshots/amass_3.png)
+```
+![Active scan](screenshots/amass_3.png)
