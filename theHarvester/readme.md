@@ -3,7 +3,6 @@
 
 # 🔹 **theHarvester – OSINT Email & Subdomain Collection**
 
-```md
 # theHarvester – OSINT Information Gathering
 
 ## 📌 Overview
