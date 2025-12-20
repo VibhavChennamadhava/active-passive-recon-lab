@@ -1,9 +1,3 @@
-
----
-
-# 🔹 **Recon-ng – Modular OSINT Framework**
-
-```md
 # Recon-ng – Modular OSINT Framework
 
 ## 📌 Overview
@@ -19,11 +13,13 @@ Recon-ng is a Python-based reconnaissance framework that allows structured OSINT
 
 ---
 
+
 ## 🧪 Steps Performed
 - Created a workspace
 - Installed marketplace modules
 - Used `viewdns_reverse_whois` module
 - Executed domain enumeration tasks
+
 
 ![Recon-ng workspace](screenshots/recon-ng_2.png)
 ![Recon-ng workspace](screenshots/recon-ng_3.png)
