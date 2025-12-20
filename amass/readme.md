@@ -20,5 +20,8 @@ Amass is an industry-standard OSINT and external asset discovery tool used to en
 ```bash
 amass enum -passive -d owasp.org
 
+![Passive scan](screenshots/amass_2.png)
 
 amass enum -active -d wix.com
+
+![Passive scan](screenshots/amass_3.png)
