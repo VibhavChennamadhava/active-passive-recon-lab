@@ -33,7 +33,7 @@ where flags -d is domain -l is limit -b is source -f is for saving
 ![Passive scan](screenshots/Harvester_5.png)
 ![Passive scan](screenshots/Harvester_6.png) 
 
-###What I Learned
+### What I Learned
 Public sources expose valuable intelligence such as emails and subdomains.
 
 Passive OSINT reduces detection risk during reconnaissance.
